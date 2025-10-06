@@ -1,0 +1,58 @@
+:root {
+  --primary: #2a7a2a;
+  --secondary: #0a4c92;
+  --font: 'Arial', sans-serif;
+}
+body {
+  font-family: var(--font);
+  margin: 0;
+  padding: 2rem;
+  background: #f9f9f9;
+  line-height: 1.6;
+}
+.resume {
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem;
+  background: #fff;
+  border: 2px solid black;
+}
+header {
+  border-top: 2px solid black;
+  padding-top: 1rem;
+  margin-bottom: 2rem;
+}
+header h3 {
+  margin: 0;
+}
+header h5 {
+  color: var(---primary);
+  font-family: 500;
+}
+section {
+  margin-bottom: 1.5rem;
+}
+.section-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(---primary);
+  margin-bottom: 0.5rem;
+}
+.job-title {
+  font-weight: bold;
+  color: var(--secondary);
+}
+ul {
+  margin: 0.5rem 0 0 1.2rem;
+}
+footer {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: var(--primary)
+}
+footer a {
+  color: var(--secondary)
+}
+footer a:hover {
+  text-decoration: underline;
+}
